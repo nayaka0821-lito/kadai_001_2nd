@@ -1,0 +1,62 @@
+* {
+  background-color: #fff;
+  color: #000;
+  box-sizing: border-box;
+}
+
+body {
+  padding: 0;
+  margin: 0;
+  font-family: "Noto Sans Japanese",sans-serif;
+  font-size: 18px;
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+/* ヘッダー */
+h1 {
+  display: block;
+  margin: ;
+}
+/* header {
+  margin: 50px 50px 20px;
+} */
+
+/* ナビゲーションメニュー */
+nav {
+  font-size: 34px;
+  text-align: left;
+}
+
+#logo > a {
+  border: 1px solid #000000;
+  font-weight: bold;
+  padding: 5px 20px;
+  text-decoration: none;
+}
+
+nav ul {
+  display: flex;
+  justify-content: space-between; 
+}
+
+nav li {
+  margin-right: 30px;
+  list-style: none;
+}
+
+nav a {
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* メインビジュアル */
+#main-visual img {
+  position: relative;
+}
+#about > h1 {
+  font-size: 34px;
+}
